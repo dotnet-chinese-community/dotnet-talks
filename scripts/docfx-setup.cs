@@ -8,7 +8,7 @@ const string tocFormat = """
   homepage: ./{0}/index.md
 """;
 
-string[] folders = ["./2024", "./2025", "./2026"];
+string[] folders = ["./2026", "./2025", "./2024"];
 
 ReadmeToIndex(Environment.CurrentDirectory);
 var rootTocPath = "./toc.yml";
